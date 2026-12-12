@@ -1,0 +1,5 @@
+build/
+dist/
+nbproject/private/
+inventory.db
+product_images/
